@@ -1,0 +1,6 @@
+@Building_from_scratch_HostAddress = http://localhost:5137
+
+GET {{Building_from_scratch_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
